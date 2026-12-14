@@ -1,3 +1,7 @@
+# 0.3.9
+* Rebuilt to get the latest AL2023 updates.
+* Update SSM version to 3.3.6133.0
+
 # 0.3.8
 * Update SSM version to 3.3.5828.0
 
